@@ -1161,3 +1161,9 @@ button:hover {
 
 
 }
+
+.highlight-link {
+  color: #22c55e;
+  /* text-decoration: none; */
+  font-weight: bold;
+}
